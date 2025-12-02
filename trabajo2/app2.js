@@ -16,9 +16,9 @@ const leer = libreria();
 const segundos = parseInt(leer("Ingrese la cantidad de segundos:  "));
 
 // La conversion
-let Minutos = segundos/60;
-let horas = segundos/3600;
-let dias = Math.round(segundos/86400);
+let Minutos = (segundos/60).toFixed(3);
+let horas = (segundos/3600).toFixed(3);
+let dias = (segundos/86400).toFixed(3);
 
 // Imprimiendo resultados
 console.log(`Segundos ingresados: ${segundos}\nDias: ${dias} \nHoras: ${horas} \nMinutos: ${Minutos}`);

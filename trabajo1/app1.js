@@ -17,7 +17,7 @@ import libreria from 'prompt-sync';
 const leer = libreria();
 
 // Ejemplo 130000
-let coste_Persona = parseInt(leer("Ingrese el coste de cada persona: "));
+const coste_Persona = parseInt(leer("Ingrese el coste de cada persona: "));
 
 // personas 4, el coste de personas para tener el dinero total
 const personas = 4;
