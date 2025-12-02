@@ -9,6 +9,11 @@ import libreria from 'prompt-sync';
 // El total debe dividirse en partes iguales entre 4 personas. Además, cada persona
 // entregará $130.000 y se debe calcular el sobrante.
 
+// Requerimiento:
+// • Usa constantes para los costos y la cantidad de personas.
+// • Usa variables para el total, el aporte individual y el sobrante.
+
+
 const leer = libreria();
 
 // Ejemplo 130000
@@ -32,6 +37,7 @@ let total_partes = total / personas;
 // dinero sobrante
 let dinero_sobrante = total - dinero;
 
+// imprimiendo resultados
 console.log(`El total a pagar por costes fijos ${total}
   \nEl total de cada uno para cubrir costes fijos: ${total_partes}
   \nDinero Sobrante: ${dinero_sobrante}`);
